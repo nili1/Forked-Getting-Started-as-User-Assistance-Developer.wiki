@@ -1,0 +1,1 @@
+![neco arc gun](https://images.steamusercontent.com/ugc/1859423720299006768/E4F9F1DE32C9F48B5829F3BA07B1F69317E786C4/?imw=512&&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
