@@ -1,1 +1,0 @@
-I don't think we can burunyuu nyan ja jaaan doridoridori our way out of this one boys.
